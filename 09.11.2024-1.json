@@ -1,0 +1,25 @@
+{
+    "name": "Sara Edwards",
+    "age": 18,
+    "address": {
+        "street": "Valenzuela Springs",
+        "city": "East Matthew",
+        "state": "North Carolina",
+        "zip": "60760"
+    },
+    "contact": {
+        "phone": "001-599-422-7007x92599",
+        "servicePhone": "800692053"
+    },
+    "birthday": "2007-21-02",
+    "ip": "141.115.185.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach maybe relationship market magazine. Drop data meeting forget decade business. See different between in consider.",
+        "bio": "Someone official place challenge. Say bill meeting administration. Successful clear story include someone amount concern."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
