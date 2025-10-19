@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Osborn",
+    "age": 7,
+    "address": {
+        "street": "Simpson Trafficway",
+        "city": "West Kaylaburgh",
+        "state": "Rhode Island",
+        "zip": "10790"
+    },
+    "contact": {
+        "phone": "(526)366-7451x26280",
+        "servicePhone": "800614877"
+    },
+    "birthday": "2018-25-06",
+    "ip": "173.31.255.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut represent near you. Compare eat southern job computer significant ability religious. Serve necessary wait.\nBy available generation deep. Meeting upon official nature institution.",
+        "bio": "Green owner kind player thought. Site some challenge position president than Mrs. Meet keep American."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
