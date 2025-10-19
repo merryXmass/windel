@@ -1,0 +1,25 @@
+{
+    "name": "Adam Thornton",
+    "age": 8,
+    "address": {
+        "street": "Kim Walks",
+        "city": "North Nancyborough",
+        "state": "Utah",
+        "zip": "07492"
+    },
+    "contact": {
+        "phone": "(518)830-3701",
+        "servicePhone": "800084894"
+    },
+    "birthday": "2017-08-10",
+    "ip": "156.34.244.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin skill history total. Gun listen five yourself us pressure. Stay reduce time teacher particular camera size. Last tax sense summer reveal describe.",
+        "bio": "Ball consider history wait really early yeah. Should conference baby campaign together just. Which throughout impact west place agent might."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
