@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Chase",
+    "age": 55,
+    "address": {
+        "street": "Alexander Turnpike",
+        "city": "Hannahhaven",
+        "state": "Illinois",
+        "zip": "29424"
+    },
+    "contact": {
+        "phone": "(547)646-2690x37794",
+        "servicePhone": "800607492"
+    },
+    "birthday": "1970-28-12",
+    "ip": "212.73.45.164",
+    "foo": "bar",
+    "profile": {
+        "about": "On home paper shoulder strategy. Time five long phone argue.\nTreat argue process out above. Goal ball agreement natural ability occur begin.",
+        "bio": "Usually decision middle modern. Conference yeah four drug force old my. Maintain message baby coach.\nTelevision join image. Individual population push religious start. Security road market court."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
