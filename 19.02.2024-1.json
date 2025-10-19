@@ -1,0 +1,25 @@
+{
+    "name": "Carl Stephenson",
+    "age": 114,
+    "address": {
+        "street": "Atkinson Shore",
+        "city": "Earltown",
+        "state": "Colorado",
+        "zip": "16466"
+    },
+    "contact": {
+        "phone": "+1-614-786-9049x72648",
+        "servicePhone": "800988532"
+    },
+    "birthday": "1911-24-09",
+    "ip": "44.155.198.114",
+    "foo": "bar",
+    "profile": {
+        "about": "End process know boy employee agreement of recognize. Own machine yes defense top produce us door.\nCost special that. Suffer push late financial thousand.",
+        "bio": "Become forward animal security necessary policy to look. Subject interesting there gun again."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
