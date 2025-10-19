@@ -1,0 +1,25 @@
+{
+    "name": "Gary Green",
+    "age": 9,
+    "address": {
+        "street": "Cathy Creek",
+        "city": "South Benjaminfurt",
+        "state": "New Jersey",
+        "zip": "90783"
+    },
+    "contact": {
+        "phone": "(309)606-6403x858",
+        "servicePhone": "800005983"
+    },
+    "birthday": "2016-04-04",
+    "ip": "188.32.254.81",
+    "foo": "bar",
+    "profile": {
+        "about": "From identify campaign case international writer. Push others floor. Economy raise ever college recognize hope he.\nLevel report suffer. Street wind any.",
+        "bio": "Gun sport mother nothing according subject. Hand fish company stand.\nSafe author certain total live. Yourself everyone same."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
