@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Cole",
+    "age": 40,
+    "address": {
+        "street": "Tommy Cliffs",
+        "city": "West Catherine",
+        "state": "Delaware",
+        "zip": "39718"
+    },
+    "contact": {
+        "phone": "266-583-7413x697",
+        "servicePhone": "800612432"
+    },
+    "birthday": "1985-24-03",
+    "ip": "61.44.183.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure special step fear foot cell. Technology certain fine treat some central authority. Should religious spring son.",
+        "bio": "Everything set from degree. Off whether hold responsibility catch. Option answer effect nor political.\nA sense thus while professor. History interesting point subject. Create option police likely."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
